@@ -1,0 +1,185 @@
+ Introduction
+
+"Welcome back, everyone!
+
+Yesterday, we learned about Linux and Red Hat. Today, instead of just listening, we're going to do some hands-on activities.
+
+By the end of this session, everyone will create their own web page and run it using a Linux server.
+
+So, let's get started!"
+
+Slide 2 – Quick Quiz
+
+"Before we begin, let's have a quick quiz to refresh what we learned yesterday.
+
+I'll ask three questions. You just need to raise your hands for A, B or C.
+
+Don't worry about getting the answers wrong. This is just a fun activity!"
+
+Slide 3 – Quiz Answers
+
+"Here are the correct answers.
+
+First, open source means the code is available for everyone to view, use, modify and share.
+
+Second, RHEL stands for Red Hat Enterprise Linux, which is an operating system.
+
+Third, Ansible is a tool used to automate IT tasks across multiple computers.
+
+I hope everyone got at least one correct!"
+
+Slide 4 – Open Your Linux Again
+
+"Now let's open our Linux environment.
+
+We'll use Google Cloud Shell by visiting shell.cloud.google.com.
+
+Sign in using your personal Gmail account and wait until you see the dollar symbol in the terminal.
+
+Once you see it, type the command whoami and press Enter.
+
+This displays your username."
+
+Slide 5 – Four Basic Linux Commands
+
+"Before creating our website, let's understand four basic Linux commands.
+
+pwd tells us our current location.
+
+ls displays the files and folders.
+
+mkdir demo creates a new folder named demo.
+
+cd demo takes us inside that folder.
+
+These commands help us navigate and manage files in Linux."
+
+Slide 6 – 60-Second Challenge
+
+"Now it's your turn!
+
+You have 60 seconds to complete three tasks.
+
+First, create a folder called mysite.
+
+Second, enter that folder.
+
+Third, check your current location.
+
+The commands are:
+
+mkdir mysite
+
+cd mysite
+
+pwd
+
+Let's see who can complete it first!"
+
+Slide 7 – Write Your First Web Page
+
+"Now comes the interesting part. Let's create our first web page!
+
+We'll use the echo command to write HTML content into a file called index.html.
+
+For example:
+
+echo "<h1>Hi, I am Nikitha</h1>" > index.html
+
+Here, h1 represents a main heading, and the greater-than symbol saves the content into the file.
+
+Next, use the cat command to display the file content.
+
+If you can see your name, congratulations! You've created your first web page."
+
+Slide 8 – Turn Your Computer into a Web Server
+
+"Now let's make our computer act as a web server.
+
+Type:
+
+python3 -m http.server 8080
+
+This command starts a simple web server on port 8080.
+
+It may look like the terminal is stuck, but actually, it's waiting for visitors.
+
+Open Web Preview, select port 8080, and you'll see your web page in the browser.
+
+When you open the page, the terminal displays a GET request. This means someone has accessed your server.
+
+And that visitor is you!"
+
+Slide 9 – Make It Your Own
+
+"Now let's customize our web page!
+
+We can add more content using two greater-than symbols.
+
+For example, we can add our hobbies, favourite movies or interests.
+
+We can also change the background colour using CSS.
+
+Next, we'll create a file called start.sh and put our server command inside it.
+
+This is called a shell script. Instead of typing the same command repeatedly, we can simply run:
+
+bash start.sh
+
+This is a basic example of automation."
+
+Slide 10 – Common Errors
+
+"While working with Linux, errors are completely normal.
+
+Let's look at some common errors and how to fix them.
+
+Command not found: Check the spelling.
+
+No such file or directory: Check whether you're in the correct folder.
+
+Event not found: Remove the exclamation mark.
+
+Address already in use: The server may already be running.
+
+Remember, error messages are clues that help us identify and fix problems."
+
+Slide 11 – Career Opportunities
+
+"Now let's connect what we learned today with real-world careers.
+
+Linux administrators manage and maintain servers.
+
+DevOps engineers automate tasks using tools like Ansible.
+
+Cloud engineers manage applications and services using platforms like OpenShift.
+
+These are some of the career opportunities where Linux skills are useful.
+
+Which career interests you the most?"
+
+Slide 12 – How to Continue Learning
+
+"If you're interested in learning more, here are three simple steps.
+
+First, connect with our SPOC, Dr. Vikram Narayanadas.
+
+Second, identify your learning interests, whether it's Linux, automation or cloud computing.
+
+Third, start learning with Linux basics.
+
+You can also add your name to the sign-up sheet before leaving."
+
+Slide 13 – Thank You
+
+"That brings us to the end of Day 2!
+
+In these two sessions, we explored Linux, learned basic commands, created our own web pages and ran a web server.
+
+I hope this hands-on experience gave you the confidence to explore more.
+
+Thank you for participating, and a special thanks to our SPOC, Dr. Vikram Narayanadas, for his support.
+
+Keep learning, keep exploring, and don't stop experimenting.
+
+Thank you, everyone!"
