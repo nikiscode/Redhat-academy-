@@ -1,4 +1,87 @@
-As a Campus Stident Ambasidor i have started a plan of conducting a event
-I have planned to conduct a Awareness or a introduction related to Red Had Academy which makes my peers to to know about the RHA
-and the free certification that they can earn by using RHA
-and fee of the disconted subjects which invreases their skill and their knowledge so that i can be used in their careeier development studies
+Slide 1 – Meet Linux and Red Hat Academy
+"Good morning everyone!
+
+I'm Nikitha, your Student Campus Ambassador for Red Hat Academy.
+
+Today, we're going to understand what Linux is, why it is important, where it is used, and how it connects to real-world career opportunities.
+
+We'll also try our first Linux command today. So let's get started!"
+Slide 2 – You have probably used Linux today
+"Let me ask you something. How many of you use Android smartphones?
+
+Did you know Android is built on the Linux kernel?
+
+Linux is used in smartphones, servers, cloud platforms and supercomputers. In fact, all 500 of the world's fastest supercomputers run Linux, according to the June 2026 TOP500 list.
+
+So, even if we don't directly interact with Linux, we use technologies powered by it every day."
+Slide 3 – Open Source: A recipe everyone can improve
+"One of the biggest advantages of Linux is that it is open source.
+
+Think of it like a recipe that everyone can access. You can read it, use it, modify it and share your improvements.
+
+That's how open-source software works.
+
+Linux, Firefox and VLC are examples of open-source software.
+
+Remember these four things: See it, Use it, Change it and Share it."
+Slide 4 – Four tools explained with a college canteen
+"Now let's understand four important Red Hat technologies using a simple canteen example.
+- RHEL: Red Hat Enterprise Linux. Think of it as the kitchen where everything operates.
+- Podman: It manages containers. Think of a container as a tiffin box containing everything an application needs.
+- OpenShift: It manages and deploys containerized applications, like a canteen manager managing multiple tiffin boxes.
+- Ansible: It automates repeated tasks, like a recipe card that tells every kitchen exactly what to do.
+For example, if we need to configure 100 computers in the same way, Ansible can automate that process."
+Slide 5 – Real jobs use these skills
+"Linux is not just something we learn academically. It is also useful for our careers.
+
+Here are three career opportunities:
+- Linux Administrator: Manages Linux systems and servers.
+- DevOps Engineer: Automates software development and deployment processes.
+- Cloud Engineer: Manages cloud infrastructure and keeps applications running.
+Let's do a small activity. Search for 'Linux fresher Bengaluru' on a job website and see what skills companies are expecting."
+Slide 6 – Red Hat Academy, here on our campus
+"So where can we learn these technologies?
+
+Red Hat Academy provides students with learning opportunities in Linux, automation and cloud computing.
+
+The benefits include free online courses, cloud labs for practical learning and certification exam discounts for eligible students.
+
+One important certification is RHCSA – Red Hat Certified System Administrator.
+
+It tests practical Linux administration skills.
+
+The 50% exam discount mentioned here has eligibility conditions: at least five students in a class and completion of at least half the course over four weeks or more."
+Slide 7 – Everyone starts at step 1
+"Learning Linux doesn't mean becoming an expert immediately. We follow a step-by-step learning path.
+1. Linux Basics: Learn commands, files and folders.
+2. Administration: Manage users, storage and services.
+3. Automation: Automate tasks using Ansible.
+4. Cloud: Learn containers and OpenShift.
+Everyone starts at the first step. No previous Linux experience is required!"
+Slide 8 – Try it now: Open your own Linux
+"Now let's move from theory to practice!
+
+Open your browser and visit shell.cloud.google.com.
+
+Sign in using your personal Gmail account and wait for the terminal to open.
+
+Once you see the dollar sign, type this command:"
+YOUR FIRST LINUX COMMAND
+whoami
+Example output
+
+student
+
+"This command displays the username of the currently logged-in user.
+
+Everyone try it! If you face any difficulty, pair up with someone next to you."
+Slide 9 – See you on Day 2
+"So today, we understood Linux, open source, important Red Hat technologies and their career opportunities.
+
+And most importantly, we executed our first Linux command!
+
+Tomorrow, we'll take the next step by building our own web page using Linux.
+
+Bring your laptop, charger and a friend.
+
+Thank you everyone! See you tomorrow!"
